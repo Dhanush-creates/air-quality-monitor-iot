@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Dark background circle -->
+  <circle cx="32" cy="32" r="32" fill="#080c10"/>
+
+  <!-- Outer glow ring (cyan) -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-opacity="0.5" stroke-dasharray="8 4"/>
+
+  <!-- AQI arc track -->
+  <circle cx="32" cy="32" r="20" fill="none" stroke="#1a2535" stroke-width="5"/>
+  <!-- AQI arc fill (~75% = moderate) -->
+  <circle cx="32" cy="32" r="20"
+    fill="none"
+    stroke="#22d3ee"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="94.2 125.6"
+    stroke-dashoffset="31.4"
+    transform="rotate(-90 32 32)"/>
+
+  <!-- Wind / air wave lines inside -->
+  <line x1="24" y1="29" x2="40" y2="29" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-opacity="0.9"/>
+  <line x1="22" y1="33" x2="38" y2="33" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-opacity="0.6"/>
+  <line x1="26" y1="37" x2="40" y2="37" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-opacity="0.35"/>
+</svg>
